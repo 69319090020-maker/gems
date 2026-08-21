@@ -1,0 +1,1321 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Item 6: การกำหนด title -->
+    <title>Racing Raster Ultimate - รวมรถแข่ง 60 คัน</title>
+    <!-- Item 46: การสร้าง CSS -->
+    <style>
+        body {
+            font-family: 'Tahoma', 'Arial', sans-serif;
+            background-color: #1a1a2e;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #0f3460;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid #e94560;
+        }
+        nav {
+            background-color: #16213e;
+            padding: 10px;
+            text-align: center;
+            sticky: top;
+        }
+        nav a {
+            color: #00fff5;
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e94560;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #16213e;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.6);
+        }
+        .section-box {
+            margin-bottom: 30px;
+            padding: 20px;
+            border: 1px solid #0f3460;
+            border-radius: 6px;
+            background-color: #1a1a2e;
+        }
+        .car-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+            gap: 15px;
+            max-height: 500px;
+            overflow-y: auto;
+            padding: 10px;
+            border: 2px solid #00fff5;
+            background: #0f3460;
+            border-radius: 6px;
+        }
+        .car-card {
+            background: #1a1a2e;
+            border: 1px solid #e94560;
+            border-radius: 6px;
+            padding: 10px;
+            text-align: center;
+        }
+        .car-card p {
+            margin: 5px 0 0 0;
+            font-size: 12px;
+            font-weight: bold;
+            color: #00fff5;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #0f3460;
+            margin-top: 30px;
+        }
+        canvas {
+            background-color: #222;
+            display: block;
+            margin: 10px auto;
+            border: 3px solid #00fff5;
+        }
+        fieldset {
+            border: 2px solid #e94560;
+            border-radius: 5px;
+            padding: 15px;
+        }
+        legend {
+            color: #00fff5;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<!-- Item 22: การกำหนด bgcolor -->
+<body bgcolor="#1a1a2e">
+
+    <!-- Header Section -->
+    <header>
+        <!-- Item 8: การกำหนด h1 -->
+        <h1>🏎️ RACING RASTER ULTIMATE 🏁</h1>
+        <!-- Item 9: การกำหนด h2 -->
+        <h2>พบกับกองทัพรถแข่ง Raster Graphic สุดอลังการกว่า 60 คัน!</h2>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <!-- Item 28: การเชื่อมโยงไปยังหน้าเว็บอื่น ที่อยู่ภายในเว็บไซต์เดียวกัน -->
+        <a href="index.html">หน้าแรก (index.html)</a> |
+        <a href="page2.html">เกี่ยวกับเกม (หน้า 2)</a> |
+        <a href="page3.html">คู่มือการเล่น (หน้า 3)</a> |
+        <a href="page4.html">ตารางคะแนน (หน้า 4)</a> |
+        <a href="page5.html">ติดต่อเรา (หน้า 5)</a> |
+        <!-- Item 27: การเชื่อมโยงไปยังพื้นที่อื่นบนหน้าเว็บเดียวกัน -->
+        <a href="#garage-section">โชว์รูมรถ 60 คัน</a> |
+        <a href="#game-section">ลองเล่นมินิเกม</a> |
+        <a href="#register-section">ลงทะเบียน</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Banner / Intro Section -->
+        <div class="section-box">
+            <!-- Item 10: การกำหนด h3 -->
+            <h3>ยินดีต้อนรับสู่ Racing Raster World</h3>
+            <!-- Item 7: การกำหนด p -->
+            <p>
+                สัมผัสประสบการณ์การแข่งรถความเร็วสูงในรูปแบบ <b>Raster Graphics</b> คลาสสิก พร้อมระบบสะสมรถแข่งสุดเท่ห์มากกว่า 60 คัน!
+            </p>
+            
+            <!-- Item 19: font face, Item 20: font size, Item 21: font color -->
+            <font face="Tahoma" size="4" color="#00fff5">
+                <!-- Item 16: b, Item 17: i, Item 18: u (น / ขีดเส้นใต้) -->
+                <b><i><u>โปรโมชั่นพิเศษ: ปลดล็อกรถสปอร์ตระดับตำนานทันทีเมื่อลงทะเบียนวันนี้!</u></i></b>
+            </font>
+
+            <br><br>
+            <!-- Item 23: การแทรกรูปภาพ, Item 24: ความกว้าง/ความสูง, Item 25: การกำหนดกรอบรูปภาพ -->
+            <img src="https://via.placeholder.com/900x250/0f3460/ffffff?text=Racing+Raster+60+Cars+Showcase" alt="Racing Raster Banner" width="100%" height="220" border="3" style="border-color: #e94560;">
+
+            <!-- Item 26: การเชื่อมโยงไปหน้าเว็บภายนอก -->
+            <p>ติดตามข่าวสารอัปเดตอย่างเป็นทางการได้ที่ <a href="https://www.steampowered.com" target="_blank" style="color: #00fff5;">Steam Store Page</a></p>
+            
+            <!-- Item 29: การแทรกลิงก์เพื่อดาวน์โหลดเอกสาร -->
+            <p>📥 <a href="game-manual.pdf" download style="color: #ffbd39;">ดาวน์โหลดคู่มือการเล่นและตารางค่าสเตตัสรถ 60 คัน (PDF)</a></p>
+            
+            <!-- Item 30: การแทรกลิงก์เพื่อฟังเพลง -->
+            <p>🎧 <a href="soundtrack.mp3" target="_blank" style="color: #ffbd39;">ฟังเพลงประกอบเกม (Soundtrack)</a></p>
+        </div>
+
+        <!-- Audio Background Section (Item 31) -->
+        <!-- Item 31: การแทรกเพลงเบื้องหลังเพจ -->
+        <audio autoplay loop hidden>
+            <source src="bgm.mp3" type="audio/mpeg">
+        </audio>
+
+        <!-- 60 CARS SHOWCASE GARAGE SECTION -->
+        <div class="section-box" id="garage-section">
+            <!-- Item 11: การกำหนด h4 -->
+            <h4>🚘 โชว์รูมรถแข่ง Raster ทั้งหมด 60 คัน (60 Raster Cars Showcase)</h4>
+            <p>เลื่อนดูและเลือกเลือกรถแข่งคันโปรดของคุณจากคอลเลกชันทั้งหมด 60 คันด้านล่างนี้:</p>
+
+            <div class="car-grid">
+
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#01</text>
+    </svg>
+                    <p>Car #01</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#02</text>
+    </svg>
+                    <p>Car #02</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#03</text>
+    </svg>
+                    <p>Car #03</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#04</text>
+    </svg>
+                    <p>Car #04</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#05</text>
+    </svg>
+                    <p>Car #05</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#06</text>
+    </svg>
+                    <p>Car #06</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#07</text>
+    </svg>
+                    <p>Car #07</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#08</text>
+    </svg>
+                    <p>Car #08</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#09</text>
+    </svg>
+                    <p>Car #09</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#10</text>
+    </svg>
+                    <p>Car #10</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#11</text>
+    </svg>
+                    <p>Car #11</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#12</text>
+    </svg>
+                    <p>Car #12</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#13</text>
+    </svg>
+                    <p>Car #13</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#14</text>
+    </svg>
+                    <p>Car #14</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#15</text>
+    </svg>
+                    <p>Car #15</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#16</text>
+    </svg>
+                    <p>Car #16</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#17</text>
+    </svg>
+                    <p>Car #17</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#18</text>
+    </svg>
+                    <p>Car #18</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#19</text>
+    </svg>
+                    <p>Car #19</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#20</text>
+    </svg>
+                    <p>Car #20</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#21</text>
+    </svg>
+                    <p>Car #21</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#22</text>
+    </svg>
+                    <p>Car #22</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#23</text>
+    </svg>
+                    <p>Car #23</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#24</text>
+    </svg>
+                    <p>Car #24</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#25</text>
+    </svg>
+                    <p>Car #25</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#26</text>
+    </svg>
+                    <p>Car #26</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#27</text>
+    </svg>
+                    <p>Car #27</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#28</text>
+    </svg>
+                    <p>Car #28</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#29</text>
+    </svg>
+                    <p>Car #29</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#30</text>
+    </svg>
+                    <p>Car #30</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#31</text>
+    </svg>
+                    <p>Car #31</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#32</text>
+    </svg>
+                    <p>Car #32</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#33</text>
+    </svg>
+                    <p>Car #33</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#34</text>
+    </svg>
+                    <p>Car #34</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#35</text>
+    </svg>
+                    <p>Car #35</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#36</text>
+    </svg>
+                    <p>Car #36</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#37</text>
+    </svg>
+                    <p>Car #37</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#38</text>
+    </svg>
+                    <p>Car #38</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#39</text>
+    </svg>
+                    <p>Car #39</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#40</text>
+    </svg>
+                    <p>Car #40</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#41</text>
+    </svg>
+                    <p>Car #41</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#42</text>
+    </svg>
+                    <p>Car #42</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#43</text>
+    </svg>
+                    <p>Car #43</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#44</text>
+    </svg>
+                    <p>Car #44</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#45</text>
+    </svg>
+                    <p>Car #45</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#46</text>
+    </svg>
+                    <p>Car #46</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#47</text>
+    </svg>
+                    <p>Car #47</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#48</text>
+    </svg>
+                    <p>Car #48</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#49</text>
+    </svg>
+                    <p>Car #49</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#50</text>
+    </svg>
+                    <p>Car #50</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e94560" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#51</text>
+    </svg>
+                    <p>Car #51</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#00fff5" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#52</text>
+    </svg>
+                    <p>Car #52</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#ffbd39" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#53</text>
+    </svg>
+                    <p>Car #53</p>
+                    <span style="font-size:10px; color:#aaa;">JDM Legend</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#4ecca3" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#54</text>
+    </svg>
+                    <p>Car #54</p>
+                    <span style="font-size:10px; color:#aaa;">Offroad Beast</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#9b59b6" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#55</text>
+    </svg>
+                    <p>Car #55</p>
+                    <span style="font-size:10px; color:#aaa;">Cyber Racer</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#3498db" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#56</text>
+    </svg>
+                    <p>Car #56</p>
+                    <span style="font-size:10px; color:#aaa;">Formula Raster</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e67e22" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#57</text>
+    </svg>
+                    <p>Car #57</p>
+                    <span style="font-size:10px; color:#aaa;">Supercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#1abc9c" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#58</text>
+    </svg>
+                    <p>Car #58</p>
+                    <span style="font-size:10px; color:#aaa;">Hypercar</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#e84393" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#59</text>
+    </svg>
+                    <p>Car #59</p>
+                    <span style="font-size:10px; color:#aaa;">Drift Spec</span>
+                </div>
+                <div class="car-card">
+                    <svg width="100%" height="60" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+        <rect x="15" y="20" width="90" height="30" rx="8" fill="#fd79a8" />
+        <rect x="35" y="10" width="45" height="20" rx="5" fill="#111" />
+        <rect x="40" y="12" width="35" height="16" rx="3" fill="#00fff5" opacity="0.8" />
+        <circle cx="30" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="52" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="30" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <circle cx="90" cy="18" r="7" fill="#444" stroke="#fff" stroke-width="2"/>
+        <text x="60" y="38" font-family="sans-serif" font-size="10" font-weight="bold" fill="#fff" text-anchor="middle">#60</text>
+    </svg>
+                    <p>Car #60</p>
+                    <span style="font-size:10px; color:#aaa;">Retro Muscle</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Game Section (JavaScript + Canvas) -->
+        <div class="section-box" id="game-section">
+            <!-- Item 12: การกำหนด h5 -->
+            <h5>🎮 มินิเกม Racing Raster (เลือกบังคับรถหลบหลีกอุปสรรค)</h5>
+            <p>กดปุ่ม <b>ลูกศร ซ้าย-ขวา</b> หรือ <b>A-D</b> เพื่อบังคับรถ!</p>
+
+            <canvas id="rasterGameCanvas" width="600" height="300"></canvas>
+
+            <!-- Item 47, 48: การแทรก JavaScript -->
+            <script>
+                const canvas = document.getElementById('rasterGameCanvas');
+                const ctx = canvas.getContext('2d');
+
+                let player = { x: 280, y: 240, width: 40, height: 50, speed: 5 };
+                let obstacles = [];
+                let score = 0;
+                let gameOver = false;
+
+                function drawPlayer() {
+                    ctx.fillStyle = '#e94560';
+                    ctx.fillRect(player.x, player.y, player.width, player.height);
+                    ctx.fillStyle = '#00fff5';
+                    ctx.fillRect(player.x + 5, player.y + 10, 30, 15);
+                }
+
+                function createObstacle() {
+                    if (Math.random() < 0.03) {
+                        let xPos = Math.random() * (canvas.width - 40);
+                        obstacles.push({ x: xPos, y: -50, width: 40, height: 40 });
+                    }
+                }
+
+                function drawObstacles() {
+                    ctx.fillStyle = '#ffbd39';
+                    for (let i = 0; i < obstacles.length; i++) {
+                        let obs = obstacles[i];
+                        obs.y += 3;
+                        ctx.fillRect(obs.x, obs.y, obs.width, obs.height);
+
+                        if (player.x < obs.x + obs.width &&
+                            player.x + player.width > obs.x &&
+                            player.y < obs.y + obs.height &&
+                            player.y + player.height > obs.y) {
+                            gameOver = true;
+                        }
+                    }
+                    obstacles = obstacles.filter(obs => obs.y < canvas.height);
+                }
+
+                function drawRoadLines() {
+                    ctx.strokeStyle = '#ffffff';
+                    ctx.setLineDash([20, 20]);
+                    ctx.beginPath();
+                    ctx.moveTo(canvas.width / 2, 0);
+                    ctx.lineTo(canvas.width / 2, canvas.height);
+                    ctx.stroke();
+                }
+
+                let keys = {};
+                window.addEventListener('keydown', e => keys[e.key] = true);
+                window.addEventListener('keyup', e => keys[e.key] = false);
+
+                function update() {
+                    if (gameOver) {
+                        ctx.fillStyle = '#ffffff';
+                        ctx.font = '30px Tahoma';
+                        ctx.fillText('GAME OVER!', 220, 150);
+                        ctx.font = '16px Tahoma';
+                        ctx.fillText('คะแนนรวม: ' + score, 250, 180);
+                        return;
+                    }
+
+                    if ((keys['ArrowLeft'] || keys['a']) && player.x > 0) player.x -= player.speed;
+                    if ((keys['ArrowRight'] || keys['d']) && player.x < canvas.width - player.width) player.x += player.speed;
+
+                    ctx.clearRect(0, 0, canvas.width, canvas.height);
+                    drawRoadLines();
+                    drawPlayer();
+                    createObstacle();
+                    drawObstacles();
+
+                    score++;
+                    ctx.fillStyle = '#00fff5';
+                    ctx.font = '16px Tahoma';
+                    ctx.fillText('Score: ' + score, 10, 25);
+
+                    requestAnimationFrame(update);
+                }
+                update();
+            </script>
+        </div>
+
+        <!-- Video Trailer Section -->
+        <div class="section-box">
+            <!-- Item 13: การกำหนด h6 -->
+            <h6>🎥 ตัวอย่างเกม Racing Raster Trailer</h6>
+            <!-- Item 32: การแทรกลิงก์วิดีโอคลิป -->
+            <video width="100%" height="280" controls>
+                <source src="trailer.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+            
+            <!-- Item 37: การสร้างไอเฟรม -->
+            <p>ดูคลิปรีวิวเพิ่มเติมผ่าน YouTube Frame:</p>
+            <iframe width="100%" height="250" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+        </div>
+
+        <!-- Game Features & Lists Section -->
+        <div class="section-box">
+            <h3>📋 คุณสมบัติเด่นของเกม</h3>
+            
+            <p><b>โหมดการเล่นทั้งหมด (Ordered List):</b></p>
+            <!-- Item 14: การกำหนด ol -->
+            <ol>
+                <li>โหมดเนื้อเรื่อง (Career Mode)</li>
+                <li>โหมดจับเวลา (Time Attack)</li>
+                <li>โหมดสะสมรถ 60 คัน (Garage Collector)</li>
+            </ol>
+
+            <p><b>ประเภทรถแข่งในเกม (Unordered List):</b></p>
+            <!-- Item 15: การกำหนด ul -->
+            <ul>
+                <li>Supercars & Hypercars</li>
+                <li>Retro Muscle & JDM Classics</li>
+                <li>Cyber Racing & Formula Raster</li>
+            </ul>
+        </div>
+
+        <!-- Leaderboard Table Section -->
+        <div class="section-box">
+            <h3>🏆 ตารางอันดับผู้เล่น (Leaderboard)</h3>
+            <!-- Item 33: การสร้างตาราง, Item 34: การกำหนดขอบตาราง, Item 35: การกำหนดสีในตาราง -->
+            <table border="2" bordercolor="#00fff5" bgcolor="#0f3460">
+                <tr bgcolor="#e94560">
+                    <th style="color: #fff; padding: 8px;">อันดับ</th>
+                    <th style="color: #fff; padding: 8px;">ชื่อผู้เล่น</th>
+                    <th style="color: #fff; padding: 8px;">รถที่ใช้</th>
+                    <th style="color: #fff; padding: 8px;">คะแนนสูงสุด</th>
+                </tr>
+                <tr align="center" bgcolor="#16213e">
+                    <td>1</td>
+                    <td>SpeedDemon99</td>
+                    <td>Raster Car #01 (Supercar)</td>
+                    <td>99,450</td>
+                </tr>
+                <tr align="center" bgcolor="#1a1a2e">
+                    <td>2</td>
+                    <td>PixelRacer</td>
+                    <td>Raster Car #15 (JDM Legend)</td>
+                    <td>88,200</td>
+                </tr>
+                <tr align="center" bgcolor="#16213e">
+                    <td>3</td>
+                    <td>CyberDrifter</td>
+                    <td>Raster Car #60 (Formula Raster)</td>
+                    <td>75,100</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Registration Form Section -->
+        <div class="section-box" id="register-section">
+            <!-- Item 45: การสร้าง Field set -->
+            <fieldset>
+                <legend>📝 ฟอร์มลงทะเบียนสมาชิกรักความเร็ว</legend>
+                <form action="#" method="post">
+                    
+                    <!-- Item 38: การสร้างฟอร์ม Text Boxes -->
+                    <p>
+                        <label>ชื่อผู้ใช้งาน (Username): </label>
+                        <input type="text" name="username" placeholder="กรอกชื่อผู้ใช้..." required>
+                    </p>
+                    <p>
+                        <label>อีเมล (Email): </label>
+                        <input type="text" name="email" placeholder="example@mail.com">
+                    </p>
+
+                    <!-- Item 42: การสร้างฟอร์ม Drop Down & Item 43: Drop Down List Grouping -->
+                    <p>
+                        <label>เลือกรถเริ่มต้นจาก 60 คัน: </label>
+                        <select name="car_select">
+                            <optgroup label="รถแข่งไฮไลต์ 10 คันแรก">
+<option value="car_1">Raster Car #01 (Supercar)</option>
+<option value="car_2">Raster Car #02 (Hypercar)</option>
+<option value="car_3">Raster Car #03 (Drift Spec)</option>
+<option value="car_4">Raster Car #04 (Retro Muscle)</option>
+<option value="car_5">Raster Car #05 (JDM Legend)</option>
+<option value="car_6">Raster Car #06 (Offroad Beast)</option>
+<option value="car_7">Raster Car #07 (Cyber Racer)</option>
+<option value="car_8">Raster Car #08 (Formula Raster)</option>
+<option value="car_9">Raster Car #09 (Supercar)</option>
+<option value="car_10">Raster Car #10 (Hypercar)</option>
+                            </optgroup>
+                            <optgroup label="รถแข่งทั้งหมด (คันที่ 11-60)">
+<option value="car_11">Raster Car #11 (Drift Spec)</option>
+<option value="car_12">Raster Car #12 (Retro Muscle)</option>
+<option value="car_13">Raster Car #13 (JDM Legend)</option>
+<option value="car_14">Raster Car #14 (Offroad Beast)</option>
+<option value="car_15">Raster Car #15 (Cyber Racer)</option>
+<option value="car_16">Raster Car #16 (Formula Raster)</option>
+<option value="car_17">Raster Car #17 (Supercar)</option>
+<option value="car_18">Raster Car #18 (Hypercar)</option>
+<option value="car_19">Raster Car #19 (Drift Spec)</option>
+<option value="car_20">Raster Car #20 (Retro Muscle)</option>
+<option value="car_21">Raster Car #21 (JDM Legend)</option>
+<option value="car_22">Raster Car #22 (Offroad Beast)</option>
+<option value="car_23">Raster Car #23 (Cyber Racer)</option>
+<option value="car_24">Raster Car #24 (Formula Raster)</option>
+<option value="car_25">Raster Car #25 (Supercar)</option>
+<option value="car_26">Raster Car #26 (Hypercar)</option>
+<option value="car_27">Raster Car #27 (Drift Spec)</option>
+<option value="car_28">Raster Car #28 (Retro Muscle)</option>
+<option value="car_29">Raster Car #29 (JDM Legend)</option>
+<option value="car_30">Raster Car #30 (Offroad Beast)</option>
+<option value="car_31">Raster Car #31 (Cyber Racer)</option>
+<option value="car_32">Raster Car #32 (Formula Raster)</option>
+<option value="car_33">Raster Car #33 (Supercar)</option>
+<option value="car_34">Raster Car #34 (Hypercar)</option>
+<option value="car_35">Raster Car #35 (Drift Spec)</option>
+<option value="car_36">Raster Car #36 (Retro Muscle)</option>
+<option value="car_37">Raster Car #37 (JDM Legend)</option>
+<option value="car_38">Raster Car #38 (Offroad Beast)</option>
+<option value="car_39">Raster Car #39 (Cyber Racer)</option>
+<option value="car_40">Raster Car #40 (Formula Raster)</option>
+<option value="car_41">Raster Car #41 (Supercar)</option>
+<option value="car_42">Raster Car #42 (Hypercar)</option>
+<option value="car_43">Raster Car #43 (Drift Spec)</option>
+<option value="car_44">Raster Car #44 (Retro Muscle)</option>
+<option value="car_45">Raster Car #45 (JDM Legend)</option>
+<option value="car_46">Raster Car #46 (Offroad Beast)</option>
+<option value="car_47">Raster Car #47 (Cyber Racer)</option>
+<option value="car_48">Raster Car #48 (Formula Raster)</option>
+<option value="car_49">Raster Car #49 (Supercar)</option>
+<option value="car_50">Raster Car #50 (Hypercar)</option>
+<option value="car_51">Raster Car #51 (Drift Spec)</option>
+<option value="car_52">Raster Car #52 (Retro Muscle)</option>
+<option value="car_53">Raster Car #53 (JDM Legend)</option>
+<option value="car_54">Raster Car #54 (Offroad Beast)</option>
+<option value="car_55">Raster Car #55 (Cyber Racer)</option>
+<option value="car_56">Raster Car #56 (Formula Raster)</option>
+<option value="car_57">Raster Car #57 (Supercar)</option>
+<option value="car_58">Raster Car #58 (Hypercar)</option>
+<option value="car_59">Raster Car #59 (Drift Spec)</option>
+<option value="car_60">Raster Car #60 (Retro Muscle)</option>
+                            </optgroup>
+                        </select>
+                    </p>
+
+                    <!-- Item 40: การสร้างฟอร์ม Radio Boxes -->
+                    <p>
+                        <label>ประเภทคอนโทรลเลอร์ที่ถนัด: </label><br>
+                        <input type="radio" id="kb" name="controls" value="keyboard" checked>
+                        <label for="kb">คีย์บอร์ด (Keyboard)</label><br>
+                        <input type="radio" id="gp" name="controls" value="gamepad">
+                        <label for="gp">จอยสติ๊ก (Gamepad)</label>
+                    </p>
+
+                    <!-- Item 39: การสร้างฟอร์ม Check Boxes -->
+                    <p>
+                        <label>ความสนใจเพิ่มเติม: </label><br>
+                        <input type="checkbox" name="interest" value="esports"> เข้าร่วมการแข่งขัน E-Sports<br>
+                        <input type="checkbox" name="interest" value="beta"> ทดสอบเกมเวอร์ชัน Beta<br>
+                        <input type="checkbox" name="interest" value="newsletter"> รับข่าวสารทางอีเมล
+                    </p>
+
+                    <!-- Item 44: การสร้าง Text Area -->
+                    <p>
+                        <label>ข้อเสนอแนะถึงผู้พัฒนา: </label><br>
+                        <textarea name="feedback" rows="4" cols="50" placeholder="พิมพ์ข้อความที่นี่..."></textarea>
+                    </p>
+
+                    <!-- Item 41: การสร้างฟอร์ม Buttons -->
+                    <p>
+                        <input type="submit" value="ลงทะเบียน">
+                        <input type="reset" value="ล้างข้อมูล">
+                        <button type="button" onclick="alert('ขอบคุณที่ลงทะเบียนรับรถ 60 คัน!')">คลิกทดสอบ</button>
+                    </p>
+                </form>
+            </fieldset>
+        </div>
+
+        <!-- Frame Concept / Hosting Section -->
+        <div class="section-box">
+            <h3>🌐 รายละเอียดโฮสติ้งและโครงสร้าง</h3>
+            <!-- Item 36: การสร้างเฟรม -->
+            <p><b>การสร้างโครงสร้างแบ่งเฟรม (Frame Structure Concept):</b> เว็บไซต์นี้ถูกออกแบบโครงสร้างยืดหยุ่นด้วย CSS/HTML Frame layout</p>
+            
+            <!-- Item 49: เว็บโฮสติ้งฟรี & Item 50: การอัปโหลด -->
+            <p><b>ข้อมูลการเผยแพร่เว็บไซต์:</b></p>
+            <ul>
+                <li><b>เว็บโฮสติ้งฟรีที่ใช้:</b> GitHub Pages / Netlify / Vercel Free Hosting</li>
+                <li><b>ขั้นตอนการอัปโหลด:</b> อัปโหลดไฟล์ผ่าน Git Command line หรือ Drag-and-Drop ผ่าน Web Dashboard ของโฮสติ้งฟรี ไปยังโฟลเดอร์ root/</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Racing Raster Game Inc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
