@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <title>เกี่ยวกับเรา</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function showAlert() { alert("ยินดีต้อนรับสู่หน้าดาวน์โหลดเอกสาร!"); } // ข้อ 47
+  </script>
+</head>
+<body onload="showAlert()">
+  <header><h1>เอกสารและบริการ</h1></header>
+  <nav><a href="index.html">หน้าแรก</a> | <a href="page2.html">สินค้า</a> | <a href="page3.html">สั่งซื้อ</a> | <a href="page4.html">มัลติมีเดีย</a> | <a href="page5.html">เกี่ยวกับเรา</a></nav>
+
+  <div class="container">
+    <h2>ดาวน์โหลดโบรชัวร์</h2>
+    <a href="brochure.pdf" download>ดาวน์โหลดคู่มือสินค้า (PDF)</a> <!-- ข้อ 29 -->
+
+    <br><br><hr><br>
+    
+    <h2>คำนวณขนาดตู้เย็น (JavaScript)</h2>
+    <button onclick="checkSize()">คลิกเพื่อรับคำแนะนำขนาดตู้เย็น</button> <!-- ข้อ 48 -->
+    <p id="demo"></p>
+
+    <script>
+      function checkSize() { // ข้อ 48
+        document.getElementById("demo").innerHTML = "สำหรับครอบครัว 3-4 คน แนะนำขนาด 10-14 คิว";
+      }
+    </script>
+  </div>
+</body>
+</html>

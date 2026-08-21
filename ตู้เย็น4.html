@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="th">
+<head><title>สั่งซื้อตู้เย็น</title><link rel="stylesheet" href="style.css"></head>
+<body>
+  <header><h1>แบบฟอร์มสั่งซื้อ</h1></header>
+  <nav><a href="index.html">หน้าแรก</a> | <a href="page2.html">สินค้า</a> | <a href="page3.html">สั่งซื้อ</a> | <a href="page4.html">มัลติมีเดีย</a> | <a href="page5.html">เกี่ยวกับเรา</a></nav>
+
+  <div class="container">
+    <form>
+      <fieldset> <!-- ข้อ 45 -->
+        <legend>ข้อมูลการสั่งซื้อ</legend>
+        
+        ชื่อ-นามสกุล: <input type="text" name="name"><br><br> <!-- ข้อ 38 -->
+        
+        เพศ: <!-- ข้อ 40 -->
+        <input type="radio" name="gender" value="m"> ชาย 
+        <input type="radio" name="gender" value="f"> หญิง<br><br>
+        
+        รุ่นที่ต้องการ: <!-- ข้อ 42, 43 -->
+        <select name="model">
+          <optgroup label="ประตูเดียว">
+            <option>Cool-Mini 5.2 คิว</option>
+          </optgroup>
+          <optgroup label="สองประตู">
+            <option>Cool-Dual 9.1 คิว</option>
+          </optgroup>
+        </select><br><br>
+
+        บริการเพิ่มเติม: <!-- ข้อ 39 -->
+        <input type="checkbox" name="opt" value="1"> ประกันเพิ่ม 3 ปี<br><br>
+
+        ที่อยู่จัดส่ง:<br>
+        <textarea name="address" rows="3" cols="30"></textarea><br><br> <!-- ข้อ 44 -->
+
+        <input type="submit" value="ยืนยันการสั่งซื้อ"> <!-- ข้อ 41 -->
+        <input type="reset" value="ล้างข้อมูล"> <!-- ข้อ 41 -->
+      </fieldset>
+    </form>
+  </div>
+</body>
+</html>
